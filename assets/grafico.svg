@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360">
+<rect width="820" height="360" fill="#101418"/>
+<text x="40" y="52" font-family="sans-serif" font-size="26" font-weight="bold" fill="#ecfeff">Carga fictícia mensal — pessoa assalariada fictícia</text>
+<text x="40" y="84" font-family="sans-serif" font-size="16" fill="#8fb6c4">total R$ 1708.67 · 26.29% da renda · simulação educacional, alíquotas inventadas</text>
+<text x="40" y="138" font-family="sans-serif" font-size="15" fill="#ecfeff">Renda (fictício)</text>
+<rect x="300" y="118" width="420" height="26" rx="13" fill="#1e2a33"/>
+<rect x="300" y="118" width="420.0" height="26" rx="13" fill="#22d3ee"/>
+<text x="732" y="138" font-family="sans-serif" font-size="15" fill="#ecfeff">562.00</text>
+<text x="40" y="194" font-family="sans-serif" font-size="15" fill="#ecfeff">Contribuição (fictícia)</text>
+<rect x="300" y="174" width="420" height="26" rx="13" fill="#1e2a33"/>
+<rect x="300" y="174" width="358.7" height="26" rx="13" fill="#67e8f9"/>
+<text x="732" y="194" font-family="sans-serif" font-size="15" fill="#ecfeff">480.00</text>
+<text x="40" y="250" font-family="sans-serif" font-size="15" fill="#ecfeff">Consumo embutido (fictício)</text>
+<rect x="300" y="230" width="420" height="26" rx="13" fill="#1e2a33"/>
+<rect x="300" y="230" width="358.7" height="26" rx="13" fill="#0ea5e9"/>
+<text x="732" y="250" font-family="sans-serif" font-size="15" fill="#ecfeff">480.00</text>
+<text x="40" y="306" font-family="sans-serif" font-size="15" fill="#ecfeff">Patrimônio (fictício)</text>
+<rect x="300" y="286" width="420" height="26" rx="13" fill="#1e2a33"/>
+<rect x="300" y="286" width="139.5" height="26" rx="13" fill="#a5f3fc"/>
+<text x="732" y="306" font-family="sans-serif" font-size="15" fill="#ecfeff">186.67</text>
+<text x="40" y="348" font-family="sans-serif" font-size="13" fill="#5b7a88">ARA 177 · Impostos Explicados — gerado pelo comando grafico</text>
+</svg>
